@@ -48,7 +48,11 @@ extension _CategoriesEditcategory on _WispenHomeState {
                           radius: 15,
                           backgroundColor: Color(value),
                           child: color == value
-                              ? Icon(Icons.check, size: 16, color: Colors.white)
+                              ? Icon(
+                                  Icons.check,
+                                  size: 16,
+                                  color: Theme.of(ctx).colorScheme.onPrimary,
+                                )
                               : null,
                         ),
                       ),

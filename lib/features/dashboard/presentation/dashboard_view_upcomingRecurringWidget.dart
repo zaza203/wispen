@@ -47,7 +47,7 @@ extension _DashboardUpcomingrecurringwidget on _WispenHomeState {
                 onTap: showRecurringRules,
                 shape: i == items.length - 1
                     ? null
-                    : Border(bottom: BorderSide(color: Color(0xFFF0F2EF))),
+                    : Border(bottom: BorderSide(color: borderColor)),
               ),
           ],
         ),

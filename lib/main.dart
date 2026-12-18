@@ -126,3 +126,5 @@ part 'features/settings/presentation/settings_view_loadStoreProducts.dart';
 part 'features/settings/presentation/settings_view_showPremium.dart';
 part 'features/transactions/presentation/transactions_view_showTransaction.dart';
 part 'features/transactions/presentation/transactions_view_transactionDetails.dart';
+
+part 'features/accounts/presentation/accounts_view_accountsScreen.dart';

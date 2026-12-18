@@ -10,7 +10,7 @@ extension _DashboardAppheader on _WispenHomeState {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Image.asset(
-              'assets/branding/wispen_wordmark.png',
+              'assets/branding/wispen_wordmark_transparent.png',
               width: 132,
               height: 38,
               fit: BoxFit.contain,
@@ -31,7 +31,7 @@ extension _DashboardAppheader on _WispenHomeState {
           ),
           child: IconButton(
             padding: EdgeInsets.zero,
-            onPressed: () => setState(() => tab = 4),
+            onPressed: () => setState(() => tab = 5),
             icon: Icon(Icons.person_outline_rounded, size: 20, color: ink),
           ),
         ),

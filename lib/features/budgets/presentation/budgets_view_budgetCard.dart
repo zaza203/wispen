@@ -123,7 +123,7 @@ extension _BudgetsBudgetcard on _WispenHomeState {
                 value: summary.utilization.clamp(0, 1),
                 minHeight: 7,
                 color: spent >= budget.amountMinor ? coral : leaf,
-                backgroundColor: const Color(0xFFEAF0EB),
+                backgroundColor: softSurfaceColor,
               ),
             ),
             SizedBox(height: 8),

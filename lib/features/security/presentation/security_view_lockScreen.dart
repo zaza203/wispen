@@ -18,7 +18,7 @@ extension _SecurityLockscreen on _WispenHomeState {
               child: Text(
                 'w',
                 style: TextStyle(
-                  color: Colors.white,
+                  color: Theme.of(context).colorScheme.onPrimary,
                   fontSize: 38,
                   fontWeight: FontWeight.w800,
                   height: 1.1,

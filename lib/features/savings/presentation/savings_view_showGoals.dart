@@ -110,7 +110,7 @@ extension _SavingsShowgoals on _WispenHomeState {
                                               .clamp(0, 1),
                                       minHeight: 6,
                                       color: leaf,
-                                      backgroundColor: const Color(0xFFEAF0EB),
+                                      backgroundColor: softSurfaceColor,
                                     ),
                                     FutureBuilder<
                                       List<FinanceGoalContribution>

@@ -95,7 +95,7 @@ extension _CategoriesShownewcategory on _WispenHomeState {
                                 ? Icon(
                                     Icons.check,
                                     size: 15,
-                                    color: Colors.white,
+                                    color: Theme.of(ctx).colorScheme.onPrimary,
                                   )
                                 : null,
                           ),

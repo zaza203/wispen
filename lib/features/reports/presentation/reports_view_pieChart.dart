@@ -2,14 +2,7 @@ part of '../../../main.dart';
 
 extension _ReportsPiechart on _WispenHomeState {
   Widget _pieChart(Map<String, int> values) {
-    final palette = [
-      leaf,
-      coral,
-      const Color(0xFF7182B0),
-      const Color(0xFFCA8A4D),
-      const Color(0xFFA477A7),
-      const Color(0xFF4C91A8),
-    ];
+    final palette = [leaf, coral, coral, leaf, forest, muted];
     final entries = values.entries.where((entry) => entry.value > 0).toList();
     if (entries.isEmpty)
       return emptyInline('No spending recorded in this period.');
@@ -31,7 +24,7 @@ extension _ReportsPiechart on _WispenHomeState {
                         '${(entries[i].value * 100 / entries.fold<int>(0, (sum, e) => sum + e.value)).round()}%',
                     titleStyle: TextStyle(
                       fontSize: 9,
-                      color: Colors.white,
+                      color: Theme.of(context).colorScheme.onPrimary,
                       fontWeight: FontWeight.w700,
                     ),
                   ),

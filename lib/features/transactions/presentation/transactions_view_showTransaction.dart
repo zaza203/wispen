@@ -58,7 +58,7 @@ extension _TransactionsShowtransaction on _WispenHomeState {
         builder: (ctx, setSheet) => Container(
           padding: const EdgeInsets.fromLTRB(20, 15, 20, 20),
           decoration: BoxDecoration(
-            color: Colors.white,
+            color: surfaceColor,
             borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
           ),
           child: Form(
@@ -74,7 +74,7 @@ extension _TransactionsShowtransaction on _WispenHomeState {
                       width: 36,
                       height: 4,
                       decoration: BoxDecoration(
-                        color: const Color(0xFFDDE5DE),
+                        color: borderColor,
                         borderRadius: BorderRadius.circular(8),
                       ),
                     ),

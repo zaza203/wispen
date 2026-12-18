@@ -8,7 +8,7 @@ extension _DashboardMetric on _WispenHomeState {
         decoration: BoxDecoration(
           color: surfaceColor,
           borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: const Color(0xFFEBEFEB)),
+          border: Border.all(color: borderColor),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

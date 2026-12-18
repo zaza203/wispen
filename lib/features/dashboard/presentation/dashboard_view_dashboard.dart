@@ -125,6 +125,12 @@ extension _DashboardDashboard on _WispenHomeState {
                     ),
                     SizedBox(height: 18),
                     financialInsights(primaryCurrencyTx),
+                    sectionTitle(
+                      'Financial graphs',
+                      'View all',
+                      () => setState(() => tab = 3),
+                    ),
+                    SizedBox(height: 8),
                     dashboardVisualizations(primaryCurrencyTx),
                     sectionTitle(
                       'Budget overview',
@@ -153,17 +159,7 @@ extension _DashboardDashboard on _WispenHomeState {
                     ),
                     SizedBox(height: 8),
                     recentTransactions(tx.take(4).toList()),
-                    SizedBox(height: 20),
-                    Center(
-                      child: Text(
-                        '✳  Your financial records stay on this device',
-                        style: TextStyle(
-                          fontSize: 10,
-                          color: Colors.blueGrey.shade400,
-                        ),
-                      ),
-                    ),
-                    SizedBox(height: 12),
+                   SizedBox(height: 12),
                   ]),
                 ),
               ),

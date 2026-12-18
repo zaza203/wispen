@@ -4,8 +4,8 @@ extension _DashboardBalancecard on _WispenHomeState {
   Widget balanceCard(int amount) => Container(
     padding: const EdgeInsets.fromLTRB(18, 16, 18, 16),
     decoration: BoxDecoration(
-      gradient: const LinearGradient(
-        colors: [Color(0xFF06483F), Color(0xFF0B6150)],
+      gradient: LinearGradient(
+        colors: [forest, leaf],
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
       ),
@@ -19,7 +19,9 @@ extension _DashboardBalancecard on _WispenHomeState {
             Text(
               'TOTAL BALANCE',
               style: TextStyle(
-                color: Color(0xFFC2D9CD),
+                color: Theme.of(
+                  context,
+                ).colorScheme.onPrimary.withValues(alpha: .78),
                 fontSize: 10,
                 fontWeight: FontWeight.w700,
                 letterSpacing: .8,
@@ -52,7 +54,9 @@ extension _DashboardBalancecard on _WispenHomeState {
                   vertical: 6,
                 ),
                 decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: .14),
+                  color: Theme.of(
+                    context,
+                  ).colorScheme.onPrimary.withValues(alpha: .14),
                   borderRadius: BorderRadius.circular(20),
                 ),
                 child: Row(
@@ -61,7 +65,7 @@ extension _DashboardBalancecard on _WispenHomeState {
                     Text(
                       selectedPeriod,
                       style: TextStyle(
-                        color: surfaceColor,
+                        color: Theme.of(context).colorScheme.onPrimary,
                         fontSize: 10,
                         fontWeight: FontWeight.w600,
                       ),
@@ -69,7 +73,7 @@ extension _DashboardBalancecard on _WispenHomeState {
                     SizedBox(width: 5),
                     Icon(
                       Icons.keyboard_arrow_down_rounded,
-                      color: surfaceColor,
+                      color: Theme.of(context).colorScheme.onPrimary,
                       size: 14,
                     ),
                   ],
@@ -91,13 +95,18 @@ extension _DashboardBalancecard on _WispenHomeState {
         SizedBox(height: 6),
         Row(
           children: [
-            Icon(Icons.trending_up_rounded, color: Color(0xFF9AD7AF), size: 15),
+            Icon(Icons.trending_up_rounded, color: leaf, size: 15),
             SizedBox(width: 4),
             Text(
               amount == 0
                   ? 'Start by adding a transaction'
                   : 'Calculated from your transactions',
-              style: TextStyle(color: Color(0xFFC2D9CD), fontSize: 10),
+              style: TextStyle(
+                color: Theme.of(
+                  context,
+                ).colorScheme.onPrimary.withValues(alpha: .78),
+                fontSize: 10,
+              ),
             ),
           ],
         ),

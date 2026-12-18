@@ -14,10 +14,10 @@ extension _DashboardCategoryicon on _WispenHomeState {
         ? Icons.payments_outlined
         : Icons.auto_awesome_outlined;
     final colors = [
-      const Color(0xFFFFF1E4),
-      const Color(0xFFE9F4EE),
-      const Color(0xFFEEF0F9),
-      const Color(0xFFF7ECF5),
+      softSurfaceColor,
+      surfaceColor,
+      softSurfaceColor,
+      surfaceColor,
     ];
     final ix = category.hashCode.abs() % colors.length;
     return Container(
@@ -27,16 +27,7 @@ extension _DashboardCategoryicon on _WispenHomeState {
         color: colors[ix],
         borderRadius: BorderRadius.circular(11),
       ),
-      child: Icon(
-        icon,
-        size: 17,
-        color: [
-          const Color(0xFFCA8A4D),
-          const Color(0xFF589A78),
-          const Color(0xFF7182B0),
-          const Color(0xFFA477A7),
-        ][ix],
-      ),
+      child: Icon(icon, size: 17, color: ix.isEven ? leaf : forest),
     );
   }
 

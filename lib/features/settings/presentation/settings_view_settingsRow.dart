@@ -17,7 +17,7 @@ extension _SettingsSettingsrow on _WispenHomeState {
         style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
       ),
       subtitle: Text(sub, style: TextStyle(fontSize: 10, color: muted)),
-      trailing: Icon(Icons.chevron_right, color: Color(0xFF9AA8A1), size: 20),
+      trailing: Icon(Icons.chevron_right, color: muted, size: 20),
     ),
   );
 }

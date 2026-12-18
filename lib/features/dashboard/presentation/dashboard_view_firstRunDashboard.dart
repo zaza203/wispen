@@ -19,7 +19,7 @@ extension _DashboardFirstrundashboard on _WispenHomeState {
                     width: 56,
                     height: 56,
                     decoration: BoxDecoration(
-                      color: Color(0xFFEAF3EC),
+                      color: softSurfaceColor,
                       shape: BoxShape.circle,
                     ),
                     child: Icon(

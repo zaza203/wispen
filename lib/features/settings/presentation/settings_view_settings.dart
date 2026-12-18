@@ -17,7 +17,7 @@ extension _SettingsSettings on _WispenHomeState {
                     width: 44,
                     height: 44,
                     decoration: BoxDecoration(
-                      color: Color(0xFFEAF3EC),
+                      color: softSurfaceColor,
                       shape: BoxShape.circle,
                     ),
                     child: Icon(Icons.person_outline, color: forest),
@@ -60,13 +60,6 @@ extension _SettingsSettings on _WispenHomeState {
                     'Appearance',
                     'Theme: ${wispenThemeMode.value.name}',
                     onTap: chooseThemeMode,
-                  ),
-                  Divider(height: 1, indent: 54),
-                  settingsRow(
-                    Icons.account_balance_wallet_outlined,
-                    'Accounts',
-                    'Cash, bank and Mobile Money',
-                    onTap: showAccounts,
                   ),
                   Divider(height: 1, indent: 54),
                   settingsRow(

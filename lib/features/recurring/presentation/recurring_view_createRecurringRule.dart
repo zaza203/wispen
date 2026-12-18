@@ -40,7 +40,7 @@ extension _RecurringCreaterecurringrule on _WispenHomeState {
             MediaQuery.of(sheetContext).viewInsets.bottom + 18,
           ),
           decoration: BoxDecoration(
-            color: Colors.white,
+            color: surfaceColor,
             borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
           ),
           child: Form(

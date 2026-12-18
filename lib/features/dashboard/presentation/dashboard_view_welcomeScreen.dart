@@ -14,7 +14,7 @@ extension _DashboardWelcomescreen on _WispenHomeState {
           children: [
             const Spacer(),
             Image.asset(
-              'assets/branding/wispen_wordmark.png',
+              'assets/branding/wispen_wordmark_transparent.png',
               width: 150,
               height: 52,
               fit: BoxFit.contain,
@@ -73,16 +73,24 @@ extension _DashboardWelcomescreen on _WispenHomeState {
               ),
             ),
             SizedBox(height: 10),
-            DropdownButtonFormField<String>(
-              initialValue: selectedCurrency,
-              decoration: InputDecoration(labelText: 'Preferred currency'),
-              items: ['XAF', 'XOF', 'USD', 'EUR', 'GBP', 'NGN', 'GHS']
-                  .map(
-                    (code) => DropdownMenuItem(value: code, child: Text(code)),
-                  )
-                  .toList(),
-              onChanged: (v) =>
-                  refresh(() => selectedCurrency = v ?? selectedCurrency),
+            InkWell(
+              borderRadius: BorderRadius.circular(12),
+              onTap: () => showCurrencyPicker(
+                context: context,
+                showFlag: true,
+                showCurrencyName: true,
+                showCurrencyCode: true,
+                favorite: const ['XAF', 'XOF', 'USD', 'EUR'],
+                onSelect: (selected) =>
+                    refresh(() => selectedCurrency = selected.code),
+              ),
+              child: InputDecorator(
+                decoration: InputDecoration(
+                  labelText: 'Preferred currency',
+                  suffixIcon: Icon(Icons.expand_more_rounded),
+                ),
+                child: Text(selectedCurrency),
+              ),
             ),
             SizedBox(height: 17),
             SizedBox(

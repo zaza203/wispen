@@ -71,6 +71,23 @@ class WispenApp extends StatelessWidget {
       theme: WispenTheme.light,
       darkTheme: WispenTheme.dark,
       themeMode: mode,
+      builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
+        value: SystemUiOverlayStyle(
+          statusBarColor: WispenPalette.current.background,
+          statusBarIconBrightness: WispenPalette.isDark
+              ? Brightness.light
+              : Brightness.dark,
+          statusBarBrightness: WispenPalette.isDark
+              ? Brightness.dark
+              : Brightness.light,
+          systemNavigationBarColor: WispenPalette.current.surface,
+          systemNavigationBarIconBrightness: WispenPalette.isDark
+              ? Brightness.light
+              : Brightness.dark,
+          systemNavigationBarDividerColor: WispenPalette.current.border,
+        ),
+        child: child ?? const SizedBox.shrink(),
+      ),
       home: WispenHome(
         initialName: initialName,
         initialCurrency: initialCurrency,

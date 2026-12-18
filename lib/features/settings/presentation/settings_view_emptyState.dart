@@ -15,7 +15,7 @@ extension _SettingsEmptystate on _WispenHomeState {
             width: 58,
             height: 58,
             decoration: BoxDecoration(
-              color: Color(0xFFEAF3EC),
+              color: softSurfaceColor,
               shape: BoxShape.circle,
             ),
             child: Icon(Icons.savings_outlined, color: forest, size: 26),

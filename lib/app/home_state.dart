@@ -33,13 +33,13 @@ class _WispenHomeState extends State<WispenHome> with WidgetsBindingObserver {
     'WISPEN_IAP_LIFETIME_ID',
   );
   bool hideBalance = false;
-  final labels = ['Home', 'Activity', 'Budgets', 'Reports', 'Settings'];
+  final labels = ['Home', 'Activity', 'Add', 'Reports', 'Accounts'];
   final icons = [
     Icons.home_rounded,
     Icons.swap_vert_rounded,
     Icons.pie_chart_outline_rounded,
     Icons.bar_chart_rounded,
-    Icons.settings_outlined,
+    Icons.account_balance_wallet_outlined,
   ];
 
   @override
@@ -152,6 +152,7 @@ class _WispenHomeState extends State<WispenHome> with WidgetsBindingObserver {
                   activity(),
                   budgets(),
                   reports(),
+                  accountsScreen(),
                   settings(),
                 ],
               ),
@@ -182,7 +183,9 @@ class _WispenHomeState extends State<WispenHome> with WidgetsBindingObserver {
                                     child: FloatingActionButton(
                                       onPressed: () => showTransaction(),
                                       backgroundColor: forest,
-                                      foregroundColor: Colors.white,
+                                      foregroundColor: Theme.of(
+                                        context,
+                                      ).colorScheme.onPrimary,
                                       elevation: 0,
                                       shape: const CircleBorder(),
                                       child: Icon(Icons.add_rounded, size: 27),
@@ -202,9 +205,7 @@ class _WispenHomeState extends State<WispenHome> with WidgetsBindingObserver {
                                         Icon(
                                           icons[i],
                                           size: 21,
-                                          color: tab == i
-                                              ? forest
-                                              : const Color(0xFF9AA8A1),
+                                          color: tab == i ? forest : muted,
                                         ),
                                         SizedBox(height: 3),
                                         Text(
@@ -214,9 +215,7 @@ class _WispenHomeState extends State<WispenHome> with WidgetsBindingObserver {
                                             fontWeight: tab == i
                                                 ? FontWeight.w700
                                                 : FontWeight.w500,
-                                            color: tab == i
-                                                ? forest
-                                                : const Color(0xFF83938B),
+                                            color: tab == i ? forest : muted,
                                           ),
                                         ),
                                       ],

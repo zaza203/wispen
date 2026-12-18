@@ -62,7 +62,7 @@ extension _DashboardSavingsoverview on _WispenHomeState {
                 value: (g.savedMinor / g.targetMinor).clamp(0, 1),
                 minHeight: 7,
                 color: leaf,
-                backgroundColor: const Color(0xFFEAF0EB),
+                backgroundColor: softSurfaceColor,
               ),
             ),
           ],

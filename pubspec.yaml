@@ -54,6 +54,7 @@ dependencies:
   excel: ^4.0.6
   in_app_purchase: ^3.3.2
   currency_picker: ^2.0.22
+  upgrader: ^13.8.0
 
 hooks:
   user_defines:
@@ -86,6 +87,7 @@ flutter:
 
   assets:
     - assets/branding/wispen_wordmark.png
+    - assets/branding/wispen_wordmark_transparent.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:

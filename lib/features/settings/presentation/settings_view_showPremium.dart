@@ -38,7 +38,7 @@ extension _SettingsShowpremium on _WispenHomeState {
                     SizedBox(height: 5),
                     Text(
                       'Premium features are only enabled after store purchase verification.',
-                      style: TextStyle(color: Colors.white70),
+                      style: TextStyle(color: muted),
                     ),
                   ],
                 ),

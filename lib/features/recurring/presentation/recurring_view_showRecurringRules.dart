@@ -10,7 +10,7 @@ extension _RecurringShowrecurringrules on _WispenHomeState {
           floatingActionButton: FloatingActionButton.extended(
             onPressed: createRecurringRule,
             backgroundColor: forest,
-            foregroundColor: Colors.white,
+            foregroundColor: Theme.of(context).colorScheme.onPrimary,
             icon: Icon(Icons.add_rounded),
             label: Text('Add schedule'),
           ),

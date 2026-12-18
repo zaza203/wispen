@@ -10,7 +10,7 @@ extension _DashboardTransactiontile on _WispenHomeState {
       padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 11),
       decoration: BoxDecoration(
         border: divider
-            ? Border(bottom: BorderSide(color: Color(0xFFF0F2EF)))
+            ? Border(bottom: BorderSide(color: borderColor))
             : null,
       ),
       child: Row(
